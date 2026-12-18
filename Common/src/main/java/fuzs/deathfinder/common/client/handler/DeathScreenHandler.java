@@ -17,7 +17,7 @@ public class DeathScreenHandler {
 
     private static BlockPos lastPlayerPosition = BlockPos.ZERO;
 
-    public static void onAfterExtract(DeathScreen screen, GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
+    public static void onAfterExtract(DeathScreen screen, GuiGraphicsExtractor guiGraphics) {
         if (!DeathFinder.CONFIG.get(ClientConfig.class).deathScreenCoordinates) {
             return;
         }

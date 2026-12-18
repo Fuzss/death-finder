@@ -1,6 +1,6 @@
 package fuzs.deathfinder.common.data.tags;
 
-import fuzs.deathfinder.common.init.ModRegistry;
+import fuzs.deathfinder.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -16,6 +16,6 @@ public class ModEntityTypeTagProvider extends AbstractTagsProvider<EntityType<?>
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.SILENT_DEATHS_ENTITY_TYPE_TAG).add(EntityTypeIds.GLOW_SQUID, EntityTypeIds.BAT);
+        this.tag(ModTags.EntityTypes.SILENT_DEATHS_ENTITY_TYPE_TAG).add(EntityTypeIds.GLOW_SQUID, EntityTypeIds.BAT);
     }
 }

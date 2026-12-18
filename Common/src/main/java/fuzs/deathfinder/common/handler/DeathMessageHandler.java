@@ -2,7 +2,7 @@ package fuzs.deathfinder.common.handler;
 
 import fuzs.deathfinder.common.DeathFinder;
 import fuzs.deathfinder.common.config.ServerConfig;
-import fuzs.deathfinder.common.init.ModRegistry;
+import fuzs.deathfinder.common.init.ModTags;
 import fuzs.deathfinder.common.util.DeathMessageBuilder;
 import fuzs.deathfinder.common.util.DeathMessageSender;
 import fuzs.puzzleslib.common.api.event.v1.core.EventResult;
@@ -104,7 +104,7 @@ public class DeathMessageHandler {
 
             @Override
             boolean isValidEntity(LivingEntity entity) {
-                return !entity.is(ModRegistry.SILENT_DEATHS_ENTITY_TYPE_TAG);
+                return !entity.is(ModTags.EntityTypes.SILENT_DEATHS_ENTITY_TYPE_TAG);
             }
         },
         NAMED() {
