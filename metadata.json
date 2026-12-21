@@ -1,10 +1,10 @@
 {
-    "minecraft": "26.4",
+    "minecraft": "26.4.1",
     "mod": {
         "id": "deathfinder",
         "group": "fuzs.deathfinder",
         "name": "Death Finder",
-        "version": "26.4.0",
+        "version": "26.4.1",
         "authors": [
             "Fuzs"
         ],
